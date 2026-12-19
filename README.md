@@ -2,6 +2,9 @@
 
 Real-time 3D Wi-Fi field visualiser and spike-triggered audio synthesiser powered by an **ESP8266** in Promiscuous Mode and **Python**.
 
+![Uploading image.png…]()
+
+
 ## How It Works
 - **ESP8266 firmware (`src/main.cpp`)** — Captures raw 2.4 GHz packets in Promiscuous Mode and streams CSV telemetry (`ts,ch,pkts,avg_rssi,spread`) over USB serial at `115200` baud.
 - **Python app (`wifi_3d_visualizer/`)** — Reads the serial stream, renders a baseline-tracked 3D wave surface in Matplotlib, and triggers short C minor pentatonic stereo synth bits via `sounddevice` when visible wave spikes occur.
